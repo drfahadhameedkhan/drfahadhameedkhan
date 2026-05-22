@@ -4,7 +4,7 @@
 ### 🔬 Research Interests
 - Science of Science & Academic Career Dynamics
 - Computational Social Science
-- Criminology - Transnational Organized Crimes)
+- Criminology - Transnational Organized Crimes
 - Drug Trafficking Network Topology, Money Laundering and Human Trafficking
 - Postdoctoral Mobility in the Global South
 
